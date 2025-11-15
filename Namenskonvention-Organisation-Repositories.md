@@ -16,7 +16,7 @@ Grundprinzipien
 - Suffix zur Klassifikation (service, lib, infra, docs, site, cli, agent, instance, test)
 
 Namensmuster
-- "<team>-<produkt>-<komponente>-<purpose-or-type>"
+- team-produkt-komponente-purpose-or-type
 
 Elemente
 - team: kurze Bezeichnung des verantwortlichen Teams oder Owners (z. B. woyss, ops, infra). Optional wenn Owner bereits klar ist.
